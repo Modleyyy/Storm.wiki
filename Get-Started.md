@@ -20,8 +20,10 @@ git clone https://github.com/Modleyyy/StormSampleProject.git
 cd StormSampleProject
 git submodule update --init
 cd Storm
+git checkout master
 git pull
 ```
+You can also just download or clone the repository without updating submodules and whatnot, just download the [Storm repo](https://github.com/Modleyyy/Storm) and put it in your project folder.
 You'll get a simple project with all you need to start making games! [You could also create a Storm project from scratch if you want to](#create-a-project-from-scratch). (it's more time consuming but okay)
 
 
